@@ -107,6 +107,13 @@ export default {
       return withSecurityHeaders(await handleListSignups(request, env, url), url);
     }
 
+    // Putnam Watch is offline until it's ready for the 2028 cycle. The files
+    // stay in putnam-watch/ so it can come back; delete this block (and
+    // restore the nav links + Voter Resources callout) to re-launch it.
+    if (url.pathname === '/putnam-watch' || url.pathname.startsWith('/putnam-watch/')) {
+      return withSecurityHeaders(new Response('Not found', { status: 404, headers: { 'Content-Type': 'text/plain' } }), url);
+    }
+
     // Everything else: serve static site files
     return withSecurityHeaders(await env.ASSETS.fetch(request), url);
   },
