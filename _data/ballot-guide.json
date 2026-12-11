@@ -3,16 +3,16 @@
     {
       "type": "Candidate Race",
       "title": "U.S. Senate (Special Election)",
-      "summary": "Filling the remainder of Marco Rubio's term after his resignation to become U.S. Secretary of State. Governor DeSantis appointed Ashley Moody to hold the seat in the interim; the winner of the November special election serves the remaining two years of the term.",
-      "details": "Ashley Moody won the Republican nomination with 80% of the vote, ahead of Chris Gleason (14%), Ernest Rivera (5%), and Neelam Perry (2%). Angie Nixon won the Democratic nomination with 56%, defeating Alex Vindman (44%). Moody and Nixon face off in November, along with one independent candidate.",
+      "summary": "Ashley Moody won the November special election and will serve the rest of Marco Rubio's term, which runs through January 2029. Governor DeSantis had appointed Moody to the seat after Rubio resigned to become U.S. Secretary of State.",
+      "details": "Statewide, Moody won about 51% of the vote to 48% for Democrat Angie Nixon. In Putnam County, Moody received 68.9% (18,272 votes), Nixon 29.9% (7,924), and Neil J. Gillespie (No Party Affiliation) 1.2% (325). In the August primaries, Moody won the Republican nomination with 80% and Nixon won the Democratic nomination with 56% over Alex Vindman.",
       "moreInfoUrl": "https://ballotpedia.org/United_States_Senate_special_election_in_Florida,_2026",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "U.S. House, District 6",
-      "summary": "Putnam County's congressional seat. Redrawn district boundaries favor the Republican nominee heading into November. Incumbent Randy Fine and Democratic nominee Eric Yonce face off for the seat.",
-      "details": "Randy Fine won the Republican nomination with 57%, ahead of Dan Bilzerian (19%), Aaron Baker (13%), Charles Gambaro (10%), and Manuel Asensio (1%). Eric Yonce won a close four-way Democratic primary with 32%, ahead of Ronnie Murchinson-Rivera (27%), Steve Morgan (23%), and Robert Cooper II (18%). Fine and Yonce meet on the November ballot.",
+      "summary": "Putnam County's congressional seat. Incumbent Randy Fine won reelection over Democratic nominee Eric Yonce.",
+      "details": "In Putnam County, Fine received 67.1% (17,463 votes), Yonce 31.5% (8,209), and Andrew Parrott (Libertarian) 1.2% (299). In the August primaries, Fine won the Republican nomination with 57% and Yonce won a close four-way Democratic primary with 32%.",
       "moreInfoUrl": "https://ballotpedia.org/Florida%27s_6th_congressional_district",
       "published": true
     },
@@ -22,21 +22,21 @@
       "summary": "Open seat; term-limited Sen. Tommy Wright is not running. Only one candidate qualified per party, so there is no primary in this race, it goes straight to the November ballot.",
       "details": "General election: Rep. Jake Johansson (Republican), Judy Ngying (Democrat), Gabriel Jude Wozniak (Libertarian).",
       "moreInfoUrl": "https://ballotpedia.org/Florida_State_Senate_District_8",
-      "published": true
+      "published": false
     },
     {
       "type": "Candidate Race",
       "title": "Florida House, District 20",
-      "summary": "Putnam County's state House seat. The incumbent and his challenger each ran unopposed within their own party, so there is no primary, it goes straight to the November ballot.",
-      "details": "General election: Rep. Judson Sapp (Republican, incumbent) vs. Lee Butler (Democrat).",
+      "summary": "Putnam County's state House seat. Incumbent Judson Sapp won reelection. Neither candidate faced a primary.",
+      "details": "In Putnam County, Sapp (Republican) received 69.5% (18,228 votes) to 30.5% (7,985) for Lee Butler (Democrat).",
       "moreInfoUrl": "https://ballotpedia.org/Judson_Sapp",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "Putnam County Commission, District 4",
-      "summary": "Putnam's most closely watched local primary. Incumbent Larry Harvey held off a challenger running on spending and animal-control accountability.",
-      "details": "Larry Harvey won the Republican nomination with 60%, defeating Joseph \"Joey\" Agner (40%). Harvey faces Joshua Florence (Democrat, firefighter running on expanding healthcare access) and Ronald Burckhard (No Party Affiliation) on the November ballot.",
+      "summary": "Putnam's most closely watched local race. Incumbent Larry Harvey won reelection after holding off a primary challenger who ran on spending and animal-control accountability.",
+      "details": "Harvey (Republican) received 64.4% (16,919 votes), Joshua Florence (Democrat) 31.2% (8,207), and Ron Burckhard (No Party Affiliation) 4.4% (1,144). In the August Republican primary, Harvey defeated Joseph \"Joey\" Agner 60% to 40%.",
       "moreInfoUrl": "https://ballotpedia.org/Joseph_Agner_(Putnam_County_Board_of_County_Commissioners_District_4,_Florida,_candidate_2026)",
       "published": true
     },
@@ -44,22 +44,22 @@
       "type": "Candidate Race",
       "title": "Palatka Mayor-Commissioner",
       "summary": "Nonpartisan race for the top elected office in the county seat. Karl Flagg, a former Palatka mayor, won an outright majority in the August primary, unseating incumbent Robbi Correa.",
-      "details": "Karl Flagg won with 58% of the vote, defeating incumbent Robbi Correa (23%), Constance Daniels (17%), and Tatyiana Henry Daniel (3%). Because Flagg cleared a majority outright, the race is decided and will not appear on the November ballot (pending confirmation that Palatka's charter doesn't require a runoff regardless).",
+      "details": "Karl Flagg won with 58% of the vote, defeating incumbent Robbi Correa (23%), Constance Daniels (17%), and Tatyiana Henry Daniel (3%). Because Flagg cleared a majority outright, the race was decided in August and did not appear on the November ballot.",
       "moreInfoUrl": "https://ballotpedia.org/Robbi_Correa_(Palatka_City_Commission_At-large_(Mayor),_Florida,_candidate_2026)",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "Palatka City Commissioner, Group 2",
-      "summary": "Nonpartisan race for one of Palatka's city commission seats.",
-      "details": "Candidates: James Norwood (former commissioner) vs. Jamaad C. Batts, Sr.",
+      "summary": "Nonpartisan race for one of Palatka's city commission seats. Former commissioner James Norwood won the seat.",
+      "details": "Norwood received 60.2% (1,550 votes) to 39.8% (1,025) for Jamaad C. Batts, Sr.",
       "moreInfoUrl": "https://www.voteputnamflorida.gov/candidates_committees/2026_candidate_contact_list.php",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "Seventh Judicial Circuit Court, Group 26",
-      "summary": "Nonpartisan judicial race covering Flagler, Putnam, St. Johns, and Volusia counties. All registered voters, regardless of party, could vote in this race. Jeanne Stratis won a majority outright in August, so the race is decided and will not appear on the November ballot.",
+      "summary": "Nonpartisan judicial race covering Flagler, Putnam, St. Johns, and Volusia counties. All registered voters, regardless of party, could vote in this race. Jeanne Stratis won a majority outright in August, so the race is decided and did not appear on the November ballot.",
       "details": "Jeanne Stratis won with 61% of the vote, defeating Carleen Leffler (39%).",
       "moreInfoUrl": "https://ballotpedia.org/Carleen_Leffler_(Florida_7th_Circuit_Court_Group_26,_Florida,_candidate_2026)",
       "published": true
@@ -67,7 +67,7 @@
     {
       "type": "Ballot Measure",
       "title": "Amendment 1: Changes to the Budget Stabilization Fund",
-      "summary": "Raises the cap on Florida's \"rainy day fund\" from 10% to 25% of general revenue, and requires an annual transfer into it (up to $750 million a year) unless the legislature votes to suspend it. Needs 60% approval to pass.",
+      "summary": "Raises the cap on Florida's \"rainy day fund\" from 10% to 25% of general revenue, and requires an annual transfer into it (up to $750 million a year) unless the legislature votes to suspend it. Failed: it needed 60% approval and received 40.9% statewide (42.2% in Putnam County).",
       "details": "Supporters say bigger reserves protect the state during recessions and disasters and can lower the state's borrowing costs. Opponents say locking up more general revenue leaves less available in a given year for schools, healthcare, and infrastructure.",
       "moreInfoUrl": "https://ballotpedia.org/Florida_Changes_to_Budget_Stabilization_Fund_Amendment_(2026)",
       "published": true
@@ -75,7 +75,7 @@
     {
       "type": "Ballot Measure",
       "title": "Amendment 2: Agriculture and Agritourism Property Tax Exemption",
-      "summary": "Exempts tangible personal property used in farming or agritourism, like tractors and harvest equipment, from property taxes. Needs 60% approval to pass.",
+      "summary": "Exempts tangible personal property used in farming or agritourism, like tractors and harvest equipment, from property taxes. Failed: it needed 60% approval and received 58.2% statewide, although Putnam County voters supported it with 70.8%.",
       "details": "Intended to lower operating costs for Florida's agricultural sector. In Putnam County, where agriculture is a significant part of the local economy, this could mean real relief for farm operations, offset by a small reduction in the county's taxable property base.",
       "moreInfoUrl": "https://ballotpedia.org/Florida_2026_ballot_measures",
       "published": true
@@ -83,7 +83,7 @@
     {
       "type": "Ballot Measure",
       "title": "Amendment 3: Homestead Tax Exemptions, Property Assessments, and Spending Restrictions",
-      "summary": "The largest of the three amendments. Raises the non-school homestead exemption from $25,000 to $150,000 in 2027 and $250,000 in 2028 (then indexes it to inflation), caps annual assessment increases on non-homestead property at 5% instead of 10%, and restricts how local governments can spend remaining property tax revenue. Needs 60% approval to pass.",
+      "summary": "The largest of the three amendments. Raises the non-school homestead exemption from $25,000 to $150,000 in 2027 and $250,000 in 2028 (then indexes it to inflation), caps annual assessment increases on non-homestead property at 5% instead of 10%, and restricts how local governments can spend remaining property tax revenue. Passed with 62.0% statewide (68.3% in Putnam County), above the 60% it needed.",
       "details": "New Florida residents (establishing residency after Dec. 31, 2026) get a smaller $50,000 exemption until they have lived in the state five years. State economists estimate the amendment would cut local government revenue statewide by close to $12 billion a year by 2031. For a county where median household income and home values both run well below the state average, a $250,000 exemption could remove a large share of residential property from the local tax base, which may push county and city governments toward new fees or reduced services to make up the difference.",
       "moreInfoUrl": "https://ballotpedia.org/Florida_Amendment_3,_Homestead_Tax_Exemptions,_Property_Assessments,_and_Spending_Restrictions_Amendment_(2026)",
       "published": true
@@ -91,7 +91,7 @@
     {
       "type": "Informational",
       "title": "Already Decided: Uncontested Local Races",
-      "summary": "These offices drew no qualified opposition and did not appear on the primary ballot. They were already elected or advanced automatically.",
+      "summary": "These offices drew no qualified opposition and did not appear on the primary or general election ballot. The candidates listed were elected automatically.",
       "details": "County Commission District 2: Leota Wilkinson (R). School Board District 1: Holly Pickens. School Board District 4: Linda Wagner. School Board District 5: Phil Leary. Soil & Water Conservation District 1: Doug Doran. Soil & Water Conservation District 3: Christy Revels Largacci. Soil & Water Conservation District 4: Jody Counts. Soil & Water Conservation District 5: Chance Clay.",
       "moreInfoUrl": "https://www.voteputnamflorida.gov/election_information/offices_up_for_election.php",
       "published": true
