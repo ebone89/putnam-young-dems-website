@@ -595,13 +595,6 @@ collections:
           - label: Elected Officials Callout Text
             name: officialsBody
             widget: text
-          - label: Putnam Watch Callout Heading
-            name: putnamWatchHeading
-            widget: string
-            hint: "Heading on the card pointing to /putnam-watch/ for the accountability/promise tracker."
-          - label: Putnam Watch Callout Text
-            name: putnamWatchBody
-            widget: text
           - { label: Ballot Guide Callout Heading, name: ballotGuideHeading, widget: string }
           - { label: Ballot Guide Callout Text, name: ballotGuideBody, widget: text }
           - { label: Closing Heading, name: ctaHeading, widget: string }
