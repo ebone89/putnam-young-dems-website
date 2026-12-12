@@ -148,7 +148,7 @@
         '</div>';
     }
 
-    fetch('_data/ballot-guide.json')
+    fetch('_data/ballot-guide.json', { cache: 'no-cache' })
       .then(function (r) { return r.json(); })
       .then(function (data) {
         var entries = (data.entries || []).filter(function (e) { return e.published !== false; });

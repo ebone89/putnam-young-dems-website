@@ -59,7 +59,9 @@ function applyCards(containerId, cards) {
 }
 
 function loadPageContent(file, applyFn) {
-  fetch(file)
+  // no-cache: always revalidate with the server so CMS edits show up
+  // immediately instead of a stale copy from the browser cache
+  fetch(file, { cache: 'no-cache' })
     .then(function (r) { return r.json(); })
     .then(applyFn)
     .catch(function () {
