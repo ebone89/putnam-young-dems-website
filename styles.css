@@ -1017,6 +1017,18 @@ section {
   text-align: center;
 }
 
+/* min-width: 0 lets a grid item shrink below its longest unbreakable word,
+   and overflow-wrap lets the email address wrap. Without both, the email
+   (wider than the card on phones around 360px and under) pushes the whole
+   column past the card's right edge, so the text looks off-center. */
+.contact-item {
+  min-width: 0;
+}
+
+.contact-item p {
+  overflow-wrap: anywhere;
+}
+
 .contact-item h3 {
   color: var(--card-heading);
   margin-bottom: 0.5rem;
@@ -1201,6 +1213,13 @@ section {
 
   .contact-block {
     grid-template-columns: 1fr;
+  }
+
+  /* Trim the contact card's side padding on phones so the content column
+     has room for the email address on one line where possible. */
+  .card:has(> .contact-block) {
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 }
 

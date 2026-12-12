@@ -48,11 +48,15 @@ const CSP_DEFAULT = [
   "img-src 'self' data: https:",
   "connect-src 'self' https://api.github.com https://github.com https://putnam-dec.solidarity.tech",
   // Without this, default-src's 'self' blocks the Solidarity Tech sign-up
-  // form's <iframe> outright (the browser never even requests it).
-  "frame-src 'self' https://putnam-dec.solidarity.tech",
+  // form's <iframe> outright (the browser never even requests it). Same for
+  // the Google Maps embed in the Contact page's "Find Us" section.
+  "frame-src 'self' https://putnam-dec.solidarity.tech https://www.google.com",
   "frame-ancestors 'none'",
   "base-uri 'self'",
-  "form-action 'self'",
+  // The Contact page's "Send Us a Message" form posts to FormSubmit, which
+  // emails the message to the org inbox. With form-action limited to 'self'
+  // the browser silently refuses to submit it (nothing happens on click).
+  "form-action 'self' https://formsubmit.co",
 ].join('; ');
 
 const CSP_ADMIN = [
