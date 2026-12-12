@@ -33,6 +33,8 @@ All tokens are defined once in `styles.css` (`:root` for light, `:root[data-them
 | `--link-hover` | Link hover color | `#D6448E` (`--azalea-pink`) | `#F2D0E2` (`--light-azalea`) |
 | `--border` | Card outlines, table cell borders | navy at 16% opacity | white at 14% opacity |
 | `--input-bg` | Form field backgrounds | `#FFFFFF` white | `#0B3057` deep navy |
+| `--result-passed` | Ballot guide "Passed" stamp | `#1E7B3A` green | `#8EE3A8` light green |
+| `--result-failed` | Ballot guide "Failed" stamp | `#B42318` red | `#FFB4A8` light coral |
 
 ## The design principle behind the theme switch
 

@@ -35,6 +35,11 @@
     /* Scoped to this page, same pattern as voter-resources.html's dates chart. */
     .ballot-type-label { display: inline-block; font-size: 0.75rem; font-family: var(--font-headline); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.15rem 0.6rem; border-radius: 999px; background: var(--azalea-pink); color: var(--clean-white); margin-bottom: 0.5rem; }
 
+    /* Passed/Failed stamp shown at the top of a card when the entry has a result. */
+    .result-stamp { display: inline-block; font-family: var(--font-headline); font-weight: 800; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.12em; padding: 0.3rem 1rem; border: 3px solid currentColor; border-radius: 6px; transform: rotate(-4deg); margin: 0.25rem 0 0.9rem; }
+    .result-stamp--passed { color: var(--result-passed); }
+    .result-stamp--failed { color: var(--result-failed); }
+
     /* .card-grid is flex, not grid, so the entries container's inline
        grid-template-columns has no effect; force true single-column here
        instead, since entries (candidate lists, details, links) run long. */
@@ -105,7 +110,11 @@
       var link = entry.moreInfoUrl
         ? '<a class="btn btn-secondary" href="' + entry.moreInfoUrl + '" target="_blank" rel="noopener">Learn More</a>'
         : '';
-      return '<div class="card">' +
+      // Optional Passed/Failed stamp, rendered above the type label
+      var stamp = entry.result
+        ? '<div><span class="result-stamp result-stamp--' + entry.result.toLowerCase() + '">' + entry.result + '</span></div>'
+        : '';
+      return '<div class="card">' + stamp +
         '<span class="ballot-type-label">' + entry.type + '</span>' +
         '<h3>' + entry.title + '</h3>' +
         '<p>' + entry.summary + '</p>' +

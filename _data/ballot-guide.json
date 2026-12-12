@@ -98,34 +98,47 @@
     },
     {
       "type": "Ballot Measure",
+      "result": "Failed",
       "title": "Amendment 1: Changes to the Budget Stabilization Fund",
-      "summary": "Failed. The amendment would have raised the cap on Florida's rainy day fund from 10% to 25% of general revenue. It needed 60% to pass.",
-      "details": "Statewide: 40.9% yes. In Putnam County: 42.2% yes, 57.8% no.",
+      "summary": "Would have let Florida keep a larger rainy day fund.",
+      "details": "40.9% yes statewide, short of the 60% needed. Putnam County: 42.2% yes.",
       "moreInfoUrl": "https://ballotpedia.org/Florida_Changes_to_Budget_Stabilization_Fund_Amendment_(2026)",
       "published": true
     },
     {
       "type": "Ballot Measure",
+      "result": "Failed",
       "title": "Amendment 2: Agriculture and Agritourism Property Tax Exemption",
-      "summary": "Failed narrowly. The amendment would have exempted farm and agritourism equipment from property taxes. It needed 60% to pass.",
-      "details": "Statewide: 58.2% yes. Putnam County voters supported it more strongly, with 70.8% yes.",
+      "summary": "Would have exempted farm and agritourism equipment from property taxes.",
+      "details": "58.2% yes statewide, short of the 60% needed. Putnam County: 70.8% yes.",
       "moreInfoUrl": "https://ballotpedia.org/Florida_2026_ballot_measures",
       "published": true
     },
     {
       "type": "Ballot Measure",
+      "result": "Passed",
       "title": "Amendment 3: Homestead Tax Exemptions, Property Assessments, and Spending Restrictions",
-      "summary": "Passed with 62.0% statewide. The non-school homestead exemption rises to $150,000 in 2027 and $250,000 in 2028, and annual assessment increases on non-homestead property are capped at 5% for all taxes except school taxes.",
-      "details": "In Putnam County: 68.3% yes. New residents who establish residency after December 31, 2026, receive a smaller $50,000 exemption until they have lived in Florida five years. State economists estimated the change would cut local government revenue statewide by close to $12 billion a year by 2031, so watch for how the county and cities adjust their budgets, fees, and services in 2027 and 2028.",
+      "summary": "Raises the homestead exemption on non-school property taxes, starting in 2027.",
+      "details": "62.0% yes statewide, clearing the 60% needed. Putnam County: 68.3% yes.",
       "moreInfoUrl": "https://ballotpedia.org/Florida_Amendment_3,_Homestead_Tax_Exemptions,_Property_Assessments,_and_Spending_Restrictions_Amendment_(2026)",
       "published": true
     },
     {
       "type": "Ballot Measure",
-      "title": "Local Referendums",
-      "summary": "Welaka voters rejected the town's Question No. 1, and Interlachen voters approved all three proposed charter amendments.",
-      "details": "Welaka Question No. 1: 40.3% yes, 59.7% no. Interlachen Charter Amendment Questions 1 to 3: approved with 71.5% to 76.7% yes.",
-      "moreInfoUrl": "https://enr.electionsfl.org/PUT/4081/Summary/",
+      "result": "Failed",
+      "title": "Town of Welaka: Charter Revision",
+      "summary": "Would have replaced Welaka's 1947 town charter with a new one.",
+      "details": "40.3% yes, 59.7% no.",
+      "moreInfoUrl": "https://www.news4jax.com/voters-guide/2026/09/17/2026-voters-guide-welaka-charter-revision/",
+      "published": true
+    },
+    {
+      "type": "Ballot Measure",
+      "result": "Passed",
+      "title": "Town of Interlachen: Charter Amendments",
+      "summary": "Three updates to Interlachen's town charter.",
+      "details": "All three passed, with 71.5% to 76.7% yes.",
+      "moreInfoUrl": "https://www.news4jax.com/voters-guide/2026/09/25/2026-voters-guide-interlachen-town-council/",
       "published": true
     },
     {

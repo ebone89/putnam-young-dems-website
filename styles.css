@@ -64,6 +64,8 @@
   --link-hover: var(--azalea-pink);
   --border: rgba(15, 61, 107, 0.16);
   --input-bg: #FFFFFF;
+  --result-passed: #1E7B3A;               /* ballot guide Passed stamp */
+  --result-failed: #B42318;               /* ballot guide Failed stamp */
 }
 
 /* Dark theme. The page drops to the deep river blue, surfaces lift a step
@@ -89,6 +91,8 @@
   --link-hover: var(--light-azalea);
   --border: rgba(255, 255, 255, 0.14);
   --input-bg: #0B3057;
+  --result-passed: #8EE3A8;
+  --result-failed: #FFB4A8;
 }
 
 /* --- Reset and Base --- */

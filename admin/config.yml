@@ -193,6 +193,13 @@ collections:
                 widget: select
                 options: ["Candidate Race", "Ballot Measure", "Informational"]
 
+              - label: Result Stamp
+                name: result
+                widget: select
+                options: ["Passed", "Failed"]
+                required: false
+                hint: "For ballot measures after the election: shows a Passed or Failed stamp at the top of the card. Leave blank before results are in."
+
               - label: Title
                 name: title
                 widget: string
