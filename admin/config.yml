@@ -205,16 +205,23 @@ collections:
                 widget: string
                 hint: "e.g. \"U.S. House, District 6\" or \"Amendment 3: Property Insurance Reform\""
 
+              - label: Winner
+                name: winner
+                widget: string
+                required: false
+                hint: "For candidate races after the election: winner's name and party, e.g. \"Ashley Moody (R)\". Shown highlighted under the title."
+
               - label: Plain-Language Summary
                 name: summary
                 widget: text
+                required: false
                 hint: "What this race or measure actually is/does, in a sentence or two, no jargon."
 
               - label: Candidates or Key Provisions
                 name: details
                 widget: text
                 required: false
-                hint: "For a race: who's running and their party. For a measure: what a yes/no vote does."
+                hint: "Put each candidate or result on its own line to show it as a list, e.g. \"Ashley Moody (R): 68.9%\"."
 
               - label: Learn More Link
                 name: moreInfoUrl

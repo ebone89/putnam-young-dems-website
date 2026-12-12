@@ -11,88 +11,119 @@
     {
       "type": "Candidate Race",
       "title": "U.S. Senate (Special Election)",
-      "summary": "Sen. Ashley Moody (R) won the special election for the rest of Marco Rubio's former term. The seat is up again in 2028.",
-      "details": "Statewide: Moody 50.9%, Angie Nixon (D) 48.0%. In Putnam County: Moody 68.9%, Nixon 29.9%, Neil J. Gillespie (NPA) 1.2%.",
+      "winner": "Ashley Moody (R)",
+      "details": "Ashley Moody (R): 68.9%\nAngie Nixon (D): 29.9%\nNeil J. Gillespie (NPA): 1.2%",
       "moreInfoUrl": "https://ballotpedia.org/United_States_Senate_special_election_in_Florida,_2026",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "Governor and Lieutenant Governor",
-      "summary": "Byron Donalds (R) won the open governor's race and takes office on January 5, 2027.",
-      "details": "In Putnam County: Donalds 67.9%, David Jolly (D) 30.3%. Six minor-party and NPA candidates and write-ins combined for less than 2%.",
+      "winner": "Byron Donalds (R)",
+      "details": "Byron Donalds (R): 67.9%\nDavid Jolly (D): 30.3%\nSix other candidates and write-ins: 1.8%",
       "moreInfoUrl": "https://ballotpedia.org/Florida_gubernatorial_election,_2026",
       "published": true
     },
     {
       "type": "Candidate Race",
-      "title": "Florida Cabinet",
-      "summary": "Republicans held all three Cabinet seats, each by about two points statewide.",
-      "details": "Attorney General: James Uthmeier (R) 50.9%, Jose Javier Rodriguez (D) 49.1%. Chief Financial Officer: Blaise Ingoglia (R) 50.9%, Annette Taddeo (D) 49.1%. Commissioner of Agriculture: Wilton Simpson (R) 51.1%, Joey Mendoza Atkins (D) 48.9%. Each Republican carried Putnam County with roughly 69% to 70% of the vote.",
-      "moreInfoUrl": "https://ballotpedia.org/Florida_elections,_2026",
+      "title": "Attorney General",
+      "winner": "James Uthmeier (R)",
+      "details": "James Uthmeier (R): 69.9%\nJose Javier Rodriguez (D): 30.1%",
+      "moreInfoUrl": "https://ballotpedia.org/Florida_Attorney_General_election,_2026",
+      "published": true
+    },
+    {
+      "type": "Candidate Race",
+      "title": "Chief Financial Officer",
+      "winner": "Blaise Ingoglia (R)",
+      "details": "Blaise Ingoglia (R): 69.4%\nAnnette Taddeo (D): 30.6%",
+      "moreInfoUrl": "https://ballotpedia.org/Florida_Chief_Financial_Officer_election,_2026",
+      "published": true
+    },
+    {
+      "type": "Candidate Race",
+      "title": "Commissioner of Agriculture",
+      "winner": "Wilton Simpson (R)",
+      "details": "Wilton Simpson (R): 69.0%\nJoey Mendoza Atkins (D): 30.5%\nWrite-ins: 0.5%",
+      "moreInfoUrl": "https://ballotpedia.org/Florida_Commissioner_of_Agriculture_election,_2026",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "U.S. House, District 6",
-      "summary": "Rep. Randy Fine (R) was re-elected to Putnam County's congressional seat.",
-      "details": "Districtwide: Fine 58.9%, Eric Yonce (D) 39.9%. In Putnam County: Fine 67.1%, Yonce 31.5%, Andrew Parrott (Libertarian) 1.2%.",
+      "winner": "Randy Fine (R)",
+      "details": "Randy Fine (R): 67.1%\nEric Yonce (D): 31.5%\nAndrew Parrott (Libertarian): 1.2%\nWrite-ins: 0.3%",
       "moreInfoUrl": "https://ballotpedia.org/Florida%27s_6th_congressional_district",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "Florida House, District 20",
-      "summary": "Rep. Judson Sapp (R) was re-elected to Putnam County's state House seat.",
-      "details": "In Putnam County: Sapp 69.5%, Lee Butler (D) 30.5%. Putnam is in State Senate District 7, which was not on the 2026 ballot; that seat is next up in 2028.",
+      "winner": "Judson Sapp (R)",
+      "details": "Judson Sapp (R): 69.5%\nLee Butler (D): 30.5%",
       "moreInfoUrl": "https://ballotpedia.org/Judson_Sapp",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "Putnam County Commission, District 4",
-      "summary": "Commissioner Larry Harvey (R) was re-elected.",
-      "details": "Harvey 64.4%, Joshua Florence (D) 31.2%, Ron Burckhard (NPA) 4.4%. Harvey had defeated Joseph \"Joey\" Agner in the August Republican primary, 60% to 40%.",
+      "winner": "Larry Harvey (R)",
+      "details": "Larry Harvey (R): 64.4%\nJoshua Florence (D): 31.2%\nRon Burckhard (NPA): 4.4%",
       "moreInfoUrl": "https://enr.electionsfl.org/PUT/4081/Summary/",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "Palatka Mayor-Commissioner",
-      "summary": "Former mayor Karl Flagg won the seat outright in the August primary, unseating incumbent Robbi Correa. The race did not appear on the November ballot.",
-      "details": "August primary: Flagg 58%, Correa 23%, Constance Daniels 17%, Tatyiana Henry Daniel 3%.",
-      "moreInfoUrl": "https://ballotpedia.org/Robbi_Correa_(Palatka_City_Commission_At-large_(Mayor),_Florida,_candidate_2026)",
+      "winner": "Karl Flagg",
+      "details": "Karl Flagg: 57.8%\nRobbi Correa: 22.5%\nConstance Daniels: 16.9%\nTatyiana Henry Daniel: 2.8%\nDecided in the August primary",
+      "moreInfoUrl": "https://enr.electionsfl.org/PUT/4013/Summary/",
       "published": true
     },
     {
       "type": "Candidate Race",
-      "title": "Palatka City Commission, Groups 2 and 4",
-      "summary": "Former commissioner James Norwood won Group 2, and Justin R. Campbell won Group 4.",
-      "details": "Group 2: Norwood 60.2%, Jamaad C. Batts Sr. 39.8%. Group 4: Campbell 56.4%, Breanna Pierce 43.6%.",
+      "title": "Palatka City Commission, Group 2",
+      "winner": "James Norwood",
+      "details": "James Norwood: 60.2%\nJamaad C. Batts Sr.: 39.8%",
       "moreInfoUrl": "https://enr.electionsfl.org/PUT/4081/Summary/",
       "published": true
     },
     {
       "type": "Candidate Race",
-      "title": "Other Municipal Races",
-      "summary": "Nelson Frank Anderson unseated Pomona Park Mayor Tony Cuevas, and Raymond Baxter and Anna Rose Larsen won the two Interlachen Town Council seats.",
-      "details": "Pomona Park Mayor: Anderson 66.4%, Cuevas 33.6%. Interlachen Town Council: Baxter 241 votes, Larsen 235, Joan A. \"Joni\" Conner 217.",
+      "title": "Palatka City Commission, Group 4",
+      "winner": "Justin R. Campbell",
+      "details": "Justin R. Campbell: 56.4%\nBreanna Pierce: 43.6%",
+      "moreInfoUrl": "https://enr.electionsfl.org/PUT/4081/Summary/",
+      "published": true
+    },
+    {
+      "type": "Candidate Race",
+      "title": "Pomona Park Mayor",
+      "winner": "Nelson Frank Anderson",
+      "details": "Nelson Frank Anderson: 66.4%\nTony Cuevas: 33.6%",
+      "moreInfoUrl": "https://enr.electionsfl.org/PUT/4081/Summary/",
+      "published": true
+    },
+    {
+      "type": "Candidate Race",
+      "title": "Interlachen Town Council (2 seats)",
+      "winner": "Raymond Baxter and Anna Rose Larsen",
+      "details": "Raymond Baxter: 34.8%\nAnna Rose Larsen: 33.9%\nJoan A. \"Joni\" Conner: 31.3%",
       "moreInfoUrl": "https://enr.electionsfl.org/PUT/4081/Summary/",
       "published": true
     },
     {
       "type": "Candidate Race",
       "title": "Seventh Judicial Circuit Court, Group 26",
-      "summary": "Jeanne Stratis won a majority outright in the August primary, so the race did not appear on the November ballot.",
-      "details": "Stratis 61%, Carleen Leffler 39%. The race was nonpartisan, so all registered voters in Flagler, Putnam, St. Johns, and Volusia counties could vote in it.",
-      "moreInfoUrl": "https://ballotpedia.org/Carleen_Leffler_(Florida_7th_Circuit_Court_Group_26,_Florida,_candidate_2026)",
+      "winner": "Jeanne Stratis",
+      "details": "Jeanne Stratis: 58.3%\nCarleen Leffler: 41.7%\nDecided in the August primary",
+      "moreInfoUrl": "https://enr.electionsfl.org/PUT/4013/Summary/",
       "published": true
     },
     {
       "type": "Informational",
       "title": "Judicial Retention Votes",
-      "summary": "Putnam voters chose to keep Florida Supreme Court Justice Carlos G. Muñiz and Fifth District Court of Appeal Judges John M. Harris, Scott D. Makar, and F. Rand Wallis on the bench.",
-      "details": "In Putnam County, \"yes\" votes ranged from 62.9% (Muñiz) to 66.5% (Harris).",
+      "details": "Justice Carlos G. Muñiz, Florida Supreme Court: retained, 62.9% yes\nJudge John M. Harris, Fifth District Court of Appeal: retained, 66.5% yes\nJudge Scott D. Makar, Fifth District Court of Appeal: retained, 65.1% yes\nJudge F. Rand Wallis, Fifth District Court of Appeal: retained, 65.3% yes",
       "moreInfoUrl": "https://enr.electionsfl.org/PUT/4081/Summary/",
       "published": true
     },
@@ -144,8 +175,7 @@
     {
       "type": "Informational",
       "title": "Elected Without Opposition",
-      "summary": "These offices drew no qualified opposition in 2026, so the candidates were elected without appearing on the ballot.",
-      "details": "County Commission District 2: Leota Wilkinson (R). School Board District 1: Holly Pickens. School Board District 4: Linda Wagner. School Board District 5: Phil Leary. Soil and Water Conservation District 1: Doug Doran. Soil and Water Conservation District 3: Christy Revels Largacci. Soil and Water Conservation District 4: Jody Counts. Soil and Water Conservation District 5: Chance Clay.",
+      "details": "County Commission, District 2: Leota Wilkinson (R)\nSchool Board, District 1: Holly Pickens\nSchool Board, District 4: Linda Wagner\nSchool Board, District 5: Phil Leary\nSoil and Water, District 1: Doug Doran\nSoil and Water, District 3: Christy Revels Largacci\nSoil and Water, District 4: Jody Counts\nSoil and Water, District 5: Chance Clay",
       "moreInfoUrl": "https://www.voteputnamflorida.gov/election_information/offices_up_for_election.php",
       "published": true
     }

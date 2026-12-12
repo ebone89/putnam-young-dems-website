@@ -40,6 +40,14 @@
     .result-stamp--passed { color: var(--result-passed); }
     .result-stamp--failed { color: var(--result-failed); }
 
+    /* Winner line on candidate race cards, and one-per-line result lists. */
+    .bg-winner { font-family: var(--font-headline); font-weight: 700; font-size: 1.2rem; color: var(--heading); margin: 0.25rem 0 0.75rem; }
+    .bg-winner-label { display: table; margin: 0 auto 0.35rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; padding: 0.15rem 0.55rem; border: 2px solid var(--result-passed); color: var(--result-passed); border-radius: 4px; }
+    .bg-list { list-style: none; padding: 0; margin: 0 0 1rem; }
+    .bg-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.15rem 1rem; text-align: left; padding: 0.45rem 0; border-top: 1px solid var(--border); }
+    .bg-li-value { font-weight: 700; margin-left: auto; text-align: right; }
+    .bg-list li:first-child { border-top: none; }
+
     /* .card-grid is flex, not grid, so the entries container's inline
        grid-template-columns has no effect; force true single-column here
        instead, since entries (candidate lists, details, links) run long. */
@@ -84,7 +92,7 @@
   <section class="hero" style="padding: 3.5rem 2rem;">
     <div class="container">
       <h1 id="bg-hero-heading" class="heading-accent">2026 Election Results</h1>
-      <p id="bg-hero-body">How Putnam County voted in the 2026 elections, from the U.S. Senate race to city commission seats and the three statewide amendments. Results are drawn from the Putnam County Supervisor of Elections' official count and certified statewide totals.</p>
+      <p id="bg-hero-body">How Putnam County voted in the 2026 elections, from the U.S. Senate race to city commission seats and the three statewide amendments. Vote shares are Putnam County results from the Supervisor of Elections' official count.</p>
     </div>
   </section>
 
@@ -106,7 +114,21 @@
     var emptyStateFallback = 'The guide for the next election is being confirmed. Check back soon, or see Key Dates on Voter Resources for registration and early voting deadlines in the meantime.';
 
     function bgEntryHTML(entry) {
-      var details = entry.details ? '<p>' + entry.details + '</p>' : '';
+      // Details with line breaks render as a list (one result or name per line);
+      // single-line details stay a paragraph.
+      var details = '';
+      if (entry.details) {
+        var lines = entry.details.split('\n').filter(function (l) { return l.trim(); });
+        details = lines.length > 1
+          ? '<ul class="bg-list">' + lines.map(function (l) {
+              // "Label: value" lines render as a row, label left and value right
+              var i = l.lastIndexOf(': ');
+              return i > 0
+                ? '<li><span class="bg-li-label">' + l.slice(0, i) + '</span><span class="bg-li-value">' + l.slice(i + 2) + '</span></li>'
+                : '<li>' + l + '</li>';
+            }).join('') + '</ul>'
+          : '<p>' + entry.details + '</p>';
+      }
       var link = entry.moreInfoUrl
         ? '<a class="btn btn-secondary" href="' + entry.moreInfoUrl + '" target="_blank" rel="noopener">Learn More</a>'
         : '';
@@ -114,11 +136,15 @@
       var stamp = entry.result
         ? '<div><span class="result-stamp result-stamp--' + entry.result.toLowerCase() + '">' + entry.result + '</span></div>'
         : '';
+      // Optional winner line for candidate races, shown right under the title
+      var winner = entry.winner
+        ? '<p class="bg-winner"><span class="bg-winner-label">Winner</span> ' + entry.winner + '</p>'
+        : '';
+      var summary = entry.summary ? '<p>' + entry.summary + '</p>' : '';
       return '<div class="card">' + stamp +
         '<span class="ballot-type-label">' + entry.type + '</span>' +
         '<h3>' + entry.title + '</h3>' +
-        '<p>' + entry.summary + '</p>' +
-        details + link +
+        winner + summary + details + link +
         '</div>';
     }
 
