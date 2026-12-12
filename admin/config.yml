@@ -223,6 +223,12 @@ collections:
                 required: false
                 hint: "Put each candidate or result on its own line to show it as a list, e.g. \"Ashley Moody (R): 68.9%\"."
 
+              - label: Result Columns
+                name: columns
+                widget: string
+                required: false
+                hint: "Column headings for the results list, e.g. \"Putnam | Statewide\". Then write each result line as \"Name: 68.9% | 50.9%\"."
+
               - label: Learn More Link
                 name: moreInfoUrl
                 widget: string
